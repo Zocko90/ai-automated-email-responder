@@ -1,0 +1,43 @@
+# ----------------
+# ENV & Credentials
+# ----------------
+.env
+*.env
+credentials.json
+service_account.json
+
+# ----------------
+# Logs & Temp files
+# ----------------
+*.log
+bot.log
+processed_emails.txt
+replied_emails.txt
+
+# ----------------
+# Python cache
+# ----------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ----------------
+# Virtual environment
+# ----------------
+venv/
+.envrc
+
+# ----------------
+# IDE / Editor configs
+# ----------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------
+# OS-specific files
+# ----------------
+.DS_Store
+Thumbs.db
